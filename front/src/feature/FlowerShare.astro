@@ -1,0 +1,28 @@
+---
+const tiers = [
+  { name: "Petite", price: "$100", detail: "4 weeks · small bouquet weekly" },
+  { name: "Classic", price: "$180", detail: "6 weeks · medium bouquet weekly", featured: true },
+  { name: "Abundant", price: "$320", detail: "8 weeks · large bouquet weekly" },
+];
+
+---
+
+
+  <section id="csa" class="bg-petal/20 py-24">
+    <div class="mx-auto max-w-6xl px-6">
+      <h2 class="text-center font-display text-4xl font-bold text-leaf">The Flower Share</h2>
+      <p class="mx-auto mt-3 max-w-xl text-center text-stone-600">Fresh flowers every week of the season.</p>
+      <div class="mt-12 grid gap-8 md:grid-cols-3">
+        {tiers.map((t) => (
+          <div class={`rounded-2xl p-8 text-center ${t.featured ? "scale-105 bg-leaf text-cream shadow-xl" : "bg-white shadow-sm"}`}>
+            <h3 class="font-display text-2xl font-bold">{t.name}</h3>
+            <p class={`mt-4 text-4xl font-bold ${t.featured ? "text-petal" : "text-bloom"}`}>{t.price}</p>
+            <p class="mt-3 text-sm opacity-80">{t.detail}</p>
+            <a href="#contact" class={`mt-6 inline-block rounded-full px-6 py-2 text-sm font-medium ${t.featured ? "bg-bloom text-white" : "border border-bloom text-bloom hover:bg-bloom hover:text-white"} transition`}>Sign up</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+

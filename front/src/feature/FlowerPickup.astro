@@ -1,0 +1,20 @@
+---
+import BouquetCard from "../components/BouquetCard.astro";
+
+const bouquets = [
+  { name: "Market Mix", price: 25, desc: "A cheerful handful of whatever is peaking this week.", img: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800" },
+  { name: "Sunflower Burst", price: 30, desc: "Bright sunflowers with zinnias and greenery.", img: "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=800" },
+  { name: "Cottage Romance", price: 45, desc: "Dahlias, cosmos, and snapdragons in soft pastels.", img: "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=800" },
+];
+---
+
+
+  <section id="bouquets" class="mx-auto max-w-6xl px-6 py-24">
+    <h2 class="text-center font-display text-4xl font-bold text-leaf">This Week's Bouquets</h2>
+    <p class="mx-auto mt-3 max-w-xl text-center text-stone-600">Available for pickup at the farm stand and local markets.</p>
+    <div class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {bouquets.map((b) => <BouquetCard {...b} />)}
+    </div>
+  </section>
+
+
