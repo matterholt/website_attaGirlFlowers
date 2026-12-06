@@ -1,0 +1,19 @@
+---
+// src/components/Header.astro
+const links = [
+  { href: "#bouquets", label: "Bouquets" },
+  { href: "#csa", label: "Flower Share" },
+  { href: "#about", label: "About" },
+];
+---
+<header class="sticky top-0 z-50 border-b border-petal/40 bg-cream/90 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    <a href="/" class="font-display text-2xl font-bold text-leaf"> Atta Girl Flowers</a>
+    <ul class="hidden gap-8 text-sm font-medium md:flex">
+      {links.map((l) => (
+        <li><a href={l.href} class="transition hover:text-bloom">{l.label}</a></li>
+      ))}
+    </ul>
+
+  </nav>
+</header>

@@ -1,0 +1,23 @@
+/* src/styles/global.css */
+@import "tailwindcss";
+
+@theme {
+  --color-petal: #f4b6c2;
+  --color-bloom: #d94f70;
+  --color-leaf: #2f5d3a;
+  --color-cream: #fdf8f1;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }/* src/styles/global.css */
+@import "tailwindcss";
+
+@theme {
+  --color-petal: #f4b6c2;
+  --color-bloom: #d94f70;
+  --color-leaf: #2f5d3a;
+  --color-cream: #fdf8f1;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
